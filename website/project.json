@@ -1,0 +1,68 @@
+{
+  "name": "ForceClick",
+  "category": "Selection & quick actions",
+  "headline": "Put selected text to work.",
+  "description": "A native macOS menu-bar assistant for the text you have selected. Capture a thought, add a task or run a quick action without losing your place.",
+  "platforms": [
+    "macOS 13+"
+  ],
+  "features": [
+    [
+      "Capture from selection",
+      "Open the command panel with Force Click or Control–Option–Space. Unsupported apps can use manual paste."
+    ],
+    [
+      "Useful direct actions",
+      "Choose Note, Todo, Event, Define, Share or Copy directly, without running a model."
+    ],
+    [
+      "Optional local commands",
+      "Connect an OpenAI-compatible local tool-calling server for natural-language commands and test the connection in settings."
+    ],
+    [
+      "Native and small",
+      "Built with Swift, AppKit and SwiftUI, with no third-party packages and a menu-bar presence."
+    ]
+  ],
+  "connections": [
+    [
+      "macOS Accessibility / AppKit",
+      "Capture selection and invoke supported native actions after the user grants system access."
+    ],
+    [
+      "OpenAI-compatible HTTP API",
+      "Optional connection to a separately running local model server."
+    ]
+  ],
+  "note": "Accessibility access must be granted in macOS settings. A local model and server are optional and are not bundled.",
+  "accent": "#d5b8ed",
+  "evidence": [
+    "README.md"
+  ],
+  "slug": "forceclick",
+  "repository": "https://github.com/jeethsuresh/forceclick",
+  "canonical": "https://jeethsuresh.github.io/forceclick/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "657df1cdc8ff675d048c4f9c5b6a262d516974ec",
+  "store_listing": false,
+  "store_url": "https://apps.gravitas.cool",
+  "store_label": "Browse Bazaar",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}
