@@ -1,0 +1,22 @@
+{
+  "name": "ForceClick",
+  "slug": "forceclick",
+  "repository": "https://github.com/jeethsuresh/forceclick",
+  "canonical": "https://jeethsuresh.github.io/forceclick/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "657df1cdc8ff675d048c4f9c5b6a262d516974ec",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "macOS Accessibility / AppKit",
+      "Capture selection and invoke supported native actions after the user grants system access."
+    ],
+    [
+      "OpenAI-compatible HTTP API",
+      "Optional connection to a separately running local model server."
+    ]
+  ]
+}
