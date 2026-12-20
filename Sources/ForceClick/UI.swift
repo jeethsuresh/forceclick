@@ -169,7 +169,11 @@ struct SettingsView: View {
                     }
                     Text("If pressure events never arrive, use ⌃⌥Space. This app does not change Trackpad settings or intercept ordinary clicks.").font(.caption).foregroundStyle(.secondary)
                 }
-            }.padding(22).tabItem { Label("General", systemImage: "gear") }
+                Section("Version") {
+                    LabeledContent("ForceClick", value: Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "Development build")
+                    LabeledContent("Release date", value: Bundle.main.object(forInfoDictionaryKey: "ReleaseDate") as? String ?? "Unavailable")
+                }
+            }.formStyle(.grouped).padding(22).tabItem { Label("General", systemImage: "gear") }
             VStack(alignment: .leading, spacing: 12) {
                 Text("Only automations you add here are available to the AI. Each run asks for confirmation.").font(.callout)
                 List(selection: $ui.selected) { ForEach(store.data.settings.automations) { a in Text(a.name).tag(a.id) } }.frame(height: 100)
