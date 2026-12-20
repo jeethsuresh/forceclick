@@ -23,6 +23,7 @@ fi
 mkdir -p "$app/Contents/MacOS"
 cp .build/release/ForceClick "$app/Contents/MacOS/ForceClick"
 cp Info.plist "$app/Contents/Info.plist"
+/usr/libexec/PlistBuddy -c "Add :ReleaseDate string $(date -u +%F)" "$app/Contents/Info.plist"
 /usr/libexec/PlistBuddy -c "Add :ForceClickBuild string ${input_hash[1,12]}" "$app/Contents/Info.plist"
 if [[ -n "${FORCECLICK_SIGNING_IDENTITY:-}" ]]; then
     codesign --force --sign "$FORCECLICK_SIGNING_IDENTITY" --identifier dev.local.forceclick "$app"
